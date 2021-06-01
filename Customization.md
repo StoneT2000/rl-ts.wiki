@@ -51,7 +51,7 @@ This will tell typescript how to correctly compile the typescript code into a us
 tsc
 ```
 
-This will produce a new file called `dqn.js` which you can now import in your javascript code to use and train as so:
+This will produce a new file called `dqn.js`. You can go ahead and delete anything related to typescript including `dqn.ts` as we no longer need it. With `dqn.js`, you can now import the JS version of DQN into your javascript code to use and train as so:
 ```js
 const DQN = require("dqn.js").DQN;
 ```
