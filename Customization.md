@@ -2,7 +2,7 @@ For scenarios where you would like to customize an environment or an algorithm e
 
 The following section will take you through how to customize an algorithm to your own needs in [typescript](#typescript) and [javascript](#javascript). 
 
-The example used is DQN and the customization added is using a linear decay schedule for the epsilon value. Epsilon is the probability of taking a purely random action instead of one that is based on the deep Q network, which is important for exploration in DQN.
+The example used is DQN and the customization added is using a linear decay schedule for the epsilon value instead of the exponential decay one that is used by RL.ts. Epsilon is the probability of taking a purely random action instead of one that is based on the deep Q network, which is important for exploration in DQN.
 
 ## Javascript
 
