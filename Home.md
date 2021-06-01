@@ -1,1 +1,1 @@
-Welcome to the rl-ts wiki!
+Welcome to the RL.ts wiki!
