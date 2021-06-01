@@ -53,7 +53,7 @@ tsc
 
 This will produce a new file called `dqn.js`. You can go ahead and delete anything related to typescript including `dqn.ts` as we no longer need it. With `dqn.js`, you can now import the JS version of DQN into your javascript code to use and train as so:
 ```js
-const DQN = require("dqn.js").DQN;
+const DQN = require("./dqn.js").DQN;
 ```
 But lets make our change first. Open up `dqn.js` and change the `getEpsilon` function to 
 
@@ -67,7 +67,7 @@ getEpsilon(timeStep, epsDecay, epsStart, epsEnd) {
 Now when training, DQN will pick epsilon values that move linearly towards epsEnd (0.05 by default) over 10000 steps and keep using a epsilon of 0.05 after 10000 steps.
 
 
-For example usage of DQN in javascript, check out https://github.com/StoneT2000/rl-ts/blob/main/examples/dqn/cartpole.js. To test your customization, you can replace the `const dqn = new RL.Algos.DQN(...)` part with `const dqn = new DQN(...)` after importing `dqn.js` with `const DQN = require("dqn.js").DQN;`
+For example usage of DQN in javascript, check out https://github.com/StoneT2000/rl-ts/blob/main/examples/dqn/cartpole.js. To test your customization, you can replace the `const dqn = new RL.Algos.DQN(...)` part with `const dqn = new DQN(...)` after importing `dqn.js` with `const DQN = require("./dqn.js").DQN;`
 
 
 ## Typescript
