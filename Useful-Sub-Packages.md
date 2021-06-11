@@ -20,7 +20,7 @@ For those fluent in the tools used by OpenAI in their [Baselines](https://github
 
 You can find the source code for the cluster tools at https://github.com/StoneT2000/rl-ts/tree/main/src/utils/clusterTools
 
-This sub package relies on the [Node.js cluster module](https://nodejs.org/api/cluster.html)
+This sub package relies on the [Node.js cluster module](https://nodejs.org/api/cluster.html). Note that this is only tested on Node.js environments and probably does not work on web environments yet (where web workers would probably be used).
 
 To import this tooling, you can either import it directly as so:
 
