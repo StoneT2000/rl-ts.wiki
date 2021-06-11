@@ -67,10 +67,11 @@ getEpsilon(timeStep, epsDecay, epsStart, epsEnd) {
 Now when training, DQN will pick epsilon values that move linearly towards epsEnd (0.05 by default) over 10000 steps and keep using a epsilon of 0.05 after 10000 steps.
 
 
-For example usage of DQN in javascript, check out https://github.com/StoneT2000/rl-ts/blob/main/examples/dqn/cartpole.js. To test your customization, you can replace the 
+For example usage of DQN in javascript, check out https://github.com/StoneT2000/rl-ts/blob/main/examples/dqn/cartpole.js. To test your customization, you can replace
 ```ts
 const dqn = new RL.Algos.DQN(...)
-``` part with 
+```
+with
 ```ts
 const dqn = new DQN(...)
 ``` 
